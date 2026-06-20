@@ -1,56 +1,37 @@
-# School Event Management System
+# `react`
 
-A beginner-friendly React project for managing school events such as Sports Day, Cultural Fest, and Parent Interaction Day.
+React is a JavaScript library for creating user interfaces.
 
-## Modules Included
+The `react` package contains only the functionality necessary to define React components. It is typically used together with a React renderer like `react-dom` for the web, or `react-native` for the native environments.
 
-1. Event list
-2. Registration form
-3. Schedule builder
-4. Volunteer assign
-5. Feedback form
-6. Photo gallery mock
-7. Notifications
-8. History
-9. Export
-10. Admin panel
+**Note:** by default, React will be in development mode. The development version includes extra warnings about common mistakes, whereas the production version includes extra performance optimizations and strips all error messages. Don't forget to use the [production build](https://reactjs.org/docs/optimizing-performance.html#use-the-production-build) when deploying your application.
 
-## Technologies Used
+## Usage
 
-- React.js
-- JavaScript ES6+
-- HTML5
-- CSS3
-- Vite
-- LocalStorage
-- lucide-react icons
+```js
+import { useState } from 'react';
+import { createRoot } from 'react-dom/client';
 
-## How To Run
+function Counter() {
+  const [count, setCount] = useState(0);
+  return (
+    <>
+      <h1>{count}</h1>
+      <button onClick={() => setCount(count + 1)}>
+        Increment
+      </button>
+    </>
+  );
+}
 
-```bash
-npm install
-npm run dev
+const root = createRoot(document.getElementById('root'));
+root.render(<Counter />);
 ```
 
-Then open the local URL shown in the terminal, usually:
+## Documentation
 
-```text
-http://localhost:5173
-```
+See https://react.dev/
 
-## Project Structure
+## API
 
-```text
-school-event-management-system/
-  index.html
-  package.json
-  src/
-    main.jsx
-    styles.css
-```
-
-## Notes For Submission
-
-- Data is saved in browser LocalStorage.
-- The Export module downloads the current event data as `school-event-report.json`.
-- This project can be extended with Express.js and MySQL later if backend storage is required.
+See https://react.dev/reference/react
